@@ -1,0 +1,112 @@
+MESSAGE 1
+- Tool used: ChatGPT
+
+
+
+1-Original prompt: write me an email for my boss
+
+ Result: The AI asked about the purpose of the
+email and the preferred language instead of
+writing an email.
+
+- Improved prompt:
+I am a project manager at Lumio, a company that
+makes lamps and light fittings. Our headquarters
+is moving from Light City to the planet Magrathea
+in five weeks.
+
+Write a professional and polite email in English
+to my manager, Marek, asking about:
+- The exact date and time of the move.
+- What employees need to prepare.
+- Which relocation expenses the company will cover.
+- Whether transportation will be provided.
+
+Include a subject line and keep the email under
+150 words.
+
+- Result: The AI generated a professional email
+addressing all four questions, but it forgot to
+include a subject line.
+
+- What made the difference: Adding context,
+specific questions and clear constraints made
+the response more relevant and useful.
+
+
+MESSAGE 2
+- Tool used: ChatGPT
+
+
+2-Original prompt: dinner idea
+
+
+- Result: The AI suggested several dinner ideas,
+but did not consider the household size,
+children's preferences or the moving situation.
+
+- Improved prompt:
+I live in Light City with my partner and our
+two children, aged 9 and 6. We are moving to
+Magrathea in five weeks and are busy packing.
+
+Suggest a quick, healthy and affordable dinner
+for four people.
+
+The meal should:
+- Take no more than 30 minutes in total.
+- Be suitable for children.
+- Use simple and affordable ingredients.
+- Require minimal cooking equipment.
+- Not contain spicy ingredients.
+
+Provide the dish name, ingredients with
+quantities, preparation steps and cooking time.
+
+- Result: The AI provided a complete one-pot
+chicken and vegetable pasta recipe for four
+people, with ingredient quantities, preparation
+steps and a stated total time of 30 minutes.
+
+- What made the difference: Providing household
+details, time limits and dietary preferences
+made the response more practical and relevant.
+
+
+MESSAGE 3
+- Tool used: ChatGPT
+
+3- Original prompt: explain pensions
+
+
+- Result: The AI provided a detailed explanation
+of pensions, including their types, financial
+contributions and a numerical example.
+However, it was too complex for a young child.
+
+- Improved prompt:
+I am a parent living in Light City on the planet
+Ursa Minor Beta. My 9-year-old child has asked
+me why their grandmother no longer works and
+how she can afford to live without a job.
+
+Explain the concept of pensions in a way
+that a 9-year-old child can easily understand.
+
+Use the following guidelines:
+- Use simple English and short sentences.
+- Use an everyday example, such as a piggy bank.
+- Explain why people receive money after retiring.
+- Avoid complex financial terms.
+- Do not invent any specific laws or pension
+  rules for this fictional planet.
+- Keep the explanation under 100 words.
+
+- Result: The AI explained pensions using simple
+language and a piggy bank example, making the
+concept easier for a child to understand.
+
+- What made the difference: Specifying the
+target audience, language level, example and
+word limit made the explanation simpler and
+more appropriate.
